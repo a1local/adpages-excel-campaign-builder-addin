@@ -1,0 +1,23 @@
+{
+  "name": "@adpages/excel-campaign-builder-addin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Microsoft Excel task pane add-in for local UTM URL building and Google Ads copy length checks.",
+  "type": "module",
+  "scripts": {
+    "check": "npm run check:js && npm run check:static",
+    "check:js": "node --check src/taskpane.js && node --check scripts/check-addin.mjs",
+    "generate:icons": "node scripts/generate-icons.mjs",
+    "check:static": "node scripts/check-addin.mjs",
+    "validate:manifest": "npx office-addin-manifest validate manifest.xml",
+    "validate:manifest:production": "npx office-addin-manifest validate -p manifest.xml"
+  },
+  "keywords": [
+    "office-addin",
+    "excel",
+    "utm",
+    "google-ads",
+    "campaign-builder"
+  ],
+  "license": "UNLICENSED"
+}
